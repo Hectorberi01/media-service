@@ -1,0 +1,15 @@
+node_modules/
+ansible/.ssh/media_service_deploy
+ansible/inventory.yml
+ansible/playbook.yml
+dist/
+.env
+.env.production
+*.log
+uploads/images/*
+uploads/documents/*
+uploads/temp/*
+!uploads/images/.gitkeep
+!uploads/documents/.gitkeep
+!uploads/temp/.gitkeep
+.DS_Store

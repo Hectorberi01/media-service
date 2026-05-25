@@ -1,0 +1,3 @@
+.ssh/media_service_deploy
+ansible/inventory.yml
+ansible/playbook.yml
