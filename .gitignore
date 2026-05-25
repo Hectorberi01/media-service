@@ -2,7 +2,7 @@ node_modules/
 ansible/.ssh/media_service_deploy
 ansible/inventory.yml
 ansible/playbook.yml
-ansible/.ssh
+ansible/.ssh/media_service_deploy.pub
 dist/
 .env
 .env.production
